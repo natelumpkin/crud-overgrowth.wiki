@@ -1,4 +1,4 @@
-# Main Features
+# Main Features (Full CRUD)
 
 ## Questions
 
@@ -14,16 +14,16 @@
 * Users can edit their own answers (editing other users' questions will not yet be supported)
 * Users can delete their own answers
 
-# Bonus Features
+# Bonus Features (Partial CRUD or non-crud features)
 
-## Tags
+## Tags (Partial CRD)
 
 * Users can tag their questions with one or more tags
 * Tags are displayed under each question
 * Users can remove tags from their questions
 * The all questions page can be filtered for questions with one or more tags
 
-## Votes
+## Votes (Partial CRD)
 
 * Users can add an upvote or downvote to other users' questions and answers
 * The total votes is displayed beside each question and answer
