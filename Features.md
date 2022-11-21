@@ -34,3 +34,9 @@
 * Users can search for questions with a search bar in the navbar
 * Users can search by content in question title or body
 * Users can also search by tag
+
+## User Profile
+
+* Users can view all their questions, answers, tags, and votes in one place
+* Sections can be sorted by score, activity, and date created
+* Other users can view your stats, top posts, and top questions
