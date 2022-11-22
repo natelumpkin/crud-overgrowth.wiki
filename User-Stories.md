@@ -144,9 +144,28 @@
 
 ## Tags (Bonus CRD Feature)
 
-Create
-Read 
-Delete
+### Adding Tags
+
+* As a logged in user, I want to be able to add tags to my own questions
+  * When creating or editing a question, I can search for available tags and add them to my questions
+  * Each tag is clearly labelled, and includes information about what the tag covers
+    * So that users knowledgeable in a certain area can find my question and quickly answer it, or so that when the question is answered, other users can find answered questions in a certain subject
+
+### Removing tags
+
+* As a logged in user, I want to be able to remove tags from my own questions
+  * When editing a question, I can remove a tag from my question
+    * So that if I change my mind about what area a question covers, I can easily remove it
+
+### Viewing Tags
+
+* As a logged in or logged out user, I want to be able to view the tags of a particular question
+  * When viewing questions wherever it is displayed, I can see a question's tags clearly displayed underneath it
+    * So that I can understand what subjects a particular question is tackling before deciding to read or answer it
+
+* As a logged in or logged out user, I can filter questions based on tags
+  * When viewing questions on the all questions page, I can add tags to the search bar, to filter viewed questions by those tags
+    * So that I can find questions or answers according to a subject I cam interested in
 
 ## Search (Bonus Feature)
 
@@ -154,3 +173,5 @@ Filter by title, body, and tag
 
 ## User Profile (Bonus Feature)
 
+View user questions, answers, votes, and tags
+View user information such as biography, location, website
