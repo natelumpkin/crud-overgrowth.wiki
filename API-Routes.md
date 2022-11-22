@@ -202,3 +202,70 @@ user's information.
 	  }
 	}
     ```
+
+## QUESTIONS
+
+### Get all Questions
+
+Returns all the questions.
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /questions
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Questions": [
+        {
+          "id": 1,
+          "userId": 1,
+          "title": "How do I render an array?",
+          "text": "I don't understand this at all. Can someone help me?",
+          "numAnswers": 12,
+          "createdAt": "Nov 22 2022 11:22",
+          "User": {
+             "id": 1,
+             "username": "demo-user",
+          }
+        }
+      ]
+    }
+    ```
+
+## Get Single Question
+
+Returns all necessary data for a single question.
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /questions/:questionId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+          "id": 1,
+          "userId": 1,
+          "title": "How do I render an array?",
+          "text": "I don't understand this at all. Can someone help me?",
+          "numAnswers": 12,
+          "createdAt": "Nov 22 2022 11:22",
+          "User": {
+             "id": 1,
+             "username": "demo-user",
+    }
+    ```
