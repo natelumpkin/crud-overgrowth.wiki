@@ -23,10 +23,10 @@
 
 ## View Answers
 
-<img width="1440" alt="Screen Shot 2022-11-21 at 4 34 20 PM" src="https://user-images.githubusercontent.com/108095119/203226579-aafe82b5-d9f4-4884-8641-55773d
+<img width="1440" alt="Screen Shot 2022-11-21 at 4 34 20 PM" src="https://user-images.githubusercontent.com/108095119/203226579-aafe82b5-d9f4-4884-8641-55773d1a2059.png">
 
 <img width="761" alt="Screen Shot 2022-11-21 at 9 07 51 PM" src="https://user-images.githubusercontent.com/108095119/203226955-de63e3a7-7a24-4459-8d22-32c1a93440d9.png">
-1a2059.png">
+
 
 
 ## Ask Question
