@@ -4,14 +4,14 @@
 
 * Questions are displayed on the all questions page in reverse chronological order
 * Users can ask questions with a detailed create question form
-* Users can edit their own questions
+* Users can edit their own questions (editing other users' questions will not yet be supported)
 * Users can delete their own questions
 
 ## Answers
 
 * Answers to questions are displayed on the single question page
 * Users can answer other users' questions with a detailed answer question form
-* Users can edit their own answers (editing other users' questions will not yet be supported)
+* Users can edit their own answers 
 * Users can delete their own answers
 
 # Bonus Features (Partial CRUD or non-crud features)
