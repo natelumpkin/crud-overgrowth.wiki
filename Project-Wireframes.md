@@ -1,15 +1,20 @@
 # Project Wireframes
 
-## Landing page
+## Landing Page, Auth, and Footer
+
+### Landing page and Navbar
 
 <img width="1440" alt="Screen Shot 2022-11-21 at 4 32 16 PM" src="https://user-images.githubusercontent.com/108095119/203224957-007f0625-a7b1-433e-9337-d92fb9a7defb.png">
 
-## Authorization
+### Authorization
 
 <img width="1440" alt="Screen Shot 2022-11-21 at 4 32 47 PM" src="https://user-images.githubusercontent.com/108095119/203225086-c9a3cfbf-1fbb-45d9-ae01-847e12cdf35c.png">
 
 <img width="1440" alt="Screen Shot 2022-11-21 at 4 33 08 PM" src="https://user-images.githubusercontent.com/108095119/203225326-65d09973-0d32-4657-a345-a757132c503c.png">
 
+### Footer
+
+<img width="1440" alt="Screen Shot 2022-11-21 at 9 33 16 PM" src="https://user-images.githubusercontent.com/108095119/203232712-2aef103b-71d9-4e31-a9a5-0167b24d10e0.png">
 
 ## Questions
 
