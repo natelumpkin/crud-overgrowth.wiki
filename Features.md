@@ -35,8 +35,10 @@
 * Users can search by content in question title or body
 * Users can also search by tag
 
-## User Profile
+## User Profile (Full CRUD)
 
 * Users can view all their questions, answers, tags, and votes in one place
 * Sections can be sorted by score, activity, and date created
 * Other users can view your stats, top posts, and top questions
+* Users can add information to their profile, such as profile image, location, bio, and links to other websites
+* User profiles can be freely updated
