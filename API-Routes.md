@@ -456,7 +456,7 @@ Returns all the answers for a question.
     }
     ```
 
-## Add Answer to Question
+### Add Answer to Question
 
 Creates and returns a new answer to an associated question
 
