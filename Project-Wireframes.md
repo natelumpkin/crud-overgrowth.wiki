@@ -67,7 +67,7 @@
 
 ## Tags (Bonus feature one)
 
-## Adding tags to a question
+### Adding tags to a question
 
 <img width="864" alt="Screen Shot 2022-11-21 at 4 36 32 PM" src="https://user-images.githubusercontent.com/108095119/203228595-ea2c578a-dec8-4ef6-9763-f7b4d66b33a3.png">
 
