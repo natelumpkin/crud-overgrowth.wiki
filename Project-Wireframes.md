@@ -31,19 +31,19 @@
 
 ## Ask Question
 
-<img width="1440" alt="Screen Shot 2022-11-21 at 4 35 40 PM" src="https://user-images.githubusercontent.com/108095119/203186827-b43a5763-6d54-4d0e-8442-4e30c9c0bad7.png">
+<img width="1440" alt="Screen Shot 2022-11-21 at 4 35 40 PM" src="https://user-images.githubusercontent.com/108095119/203227442-8457bcc1-40fe-4532-a101-f59d80227d7c.png">
 
-<img width="873" alt="Screen Shot 2022-11-21 at 4 36 17 PM" src="https://user-images.githubusercontent.com/108095119/203186851-d4cfb18f-03d2-47f4-a21a-8168a3ded8a5.png">
+<img width="873" alt="Screen Shot 2022-11-21 at 4 36 17 PM" src="https://user-images.githubusercontent.com/108095119/203227574-674e7d18-517c-4779-995f-c4f387a7da93.png">
 
 <img width="876" alt="Screen Shot 2022-11-21 at 4 36 22 PM" src="https://user-images.githubusercontent.com/108095119/203186870-d8d42692-cabd-4631-a6ca-68ff90e97d9a.png">
 
-<img width="1359" alt="Screen Shot 2022-11-21 at 4 36 57 PM" src="https://user-images.githubusercontent.com/108095119/203186955-73229809-1252-4587-8fa9-bcbb56997e87.png">
+<img width="1359" alt="Screen Shot 2022-11-21 at 4 36 57 PM" src="https://user-images.githubusercontent.com/108095119/203227916-976ec712-e08f-472e-8a30-46a484f1a498.png">
 
-<img width="1440" alt="Screen Shot 2022-11-21 at 4 38 04 PM" src="https://user-images.githubusercontent.com/108095119/203186989-03c79ac4-d9e1-4dbe-bfab-37cbca6ad809.png">
+<img width="1440" alt="Screen Shot 2022-11-21 at 4 38 04 PM" src="https://user-images.githubusercontent.com/108095119/203228106-adffba98-7bd3-4a3d-bbdb-506687494188.png">
 
 ## Editing a question
 
-<img width="1440" alt="Screen Shot 2022-11-21 at 4 38 12 PM" src="https://user-images.githubusercontent.com/108095119/203187014-d4bf3d4e-79b9-418a-9271-fd5bef12f118.png">
+<img width="1440" alt="Screen Shot 2022-11-21 at 4 38 12 PM" src="https://user-images.githubusercontent.com/108095119/203228369-db96937d-68a7-4d9c-8a47-563707e45041.png">
 
 ## Deleting a question
 
@@ -51,23 +51,21 @@
 
 ## Adding tags to a question
 
-<img width="864" alt="Screen Shot 2022-11-21 at 4 36 32 PM" src="https://user-images.githubusercontent.com/108095119/203186926-22028b98-f362-4393-ad93-a432bae2f86f.png">
+<img width="864" alt="Screen Shot 2022-11-21 at 4 36 32 PM" src="https://user-images.githubusercontent.com/108095119/203228595-ea2c578a-dec8-4ef6-9763-f7b4d66b33a3.png">
 
 ## Answer a Question
 
-<img width="1440" alt="Screen Shot 2022-11-21 at 4 34 30 PM" src="https://user-images.githubusercontent.com/108095119/203186671-95b03183-a444-46c9-ac9d-03bd840ab8a5.png">
+<img width="1440" alt="Screen Shot 2022-11-21 at 4 34 30 PM" src="https://user-images.githubusercontent.com/108095119/203228921-7966b39f-7bb7-4d4b-95ea-636c8ee2576b.png">
 
-<img width="1440" alt="Screen Shot 2022-11-21 at 4 34 53 PM" src="https://user-images.githubusercontent.com/108095119/203186690-90f5dd0e-5f0f-45ea-9886-43dc283babc9.png">
+<img width="1440" alt="Screen Shot 2022-11-21 at 4 34 53 PM" src="https://user-images.githubusercontent.com/108095119/203229592-b7961bdb-a13b-469e-b0e9-54480b688bb1.png">
 
-<img width="1440" alt="Screen Shot 2022-11-21 at 4 35 06 PM" src="https://user-images.githubusercontent.com/108095119/203186724-7dbac72c-0f80-4d9b-bf3a-94044d376243.png">
+<img width="1440" alt="Screen Shot 2022-11-21 at 4 35 06 PM" src="https://user-images.githubusercontent.com/108095119/203230024-bdba1fe9-04e9-4f16-9768-c5e2d336f08a.png">
 
 ## Edit an answer
 
-<img width="1440" alt="Screen Shot 2022-11-21 at 4 35 16 PM" src="https://user-images.githubusercontent.com/108095119/203186770-04708edb-cf76-4d8f-92d6-4370cccae8e1.png">
+<img width="1440" alt="Screen Shot 2022-11-21 at 4 35 16 PM" src="https://user-images.githubusercontent.com/108095119/203230463-50b8bb38-a469-471c-9028-2fad818b2f1e.png">
 
 ## Delete an answer
 
 <img width="1440" alt="Screen Shot 2022-11-21 at 4 35 24 PM" src="https://user-images.githubusercontent.com/108095119/203186801-bad52202-fe13-4705-8356-b31f0dbf736b.png">
-
-
 
