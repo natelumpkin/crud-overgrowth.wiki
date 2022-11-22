@@ -269,3 +269,323 @@ Returns all necessary data for a single question.
              "username": "demo-user",
     }
     ```
+
+
+* Error response: Couldn't find a Question with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Question couldn't be found",
+    }
+    ```
+
+## Create Question
+
+Creates and returns a new question.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /questions/
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "title": "How do I render an array?",
+      "body": "I don't understand this at all. Can someone help me?"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "How do I render an array?",
+      "body": "I don't understand this at all. Can someone help me?"
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:39:36"
+    }
+    ```
+
+* Error Response: Body validation error
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {
+              "text": "This field is required",
+	      "title": "This field is required"
+       } 
+    }
+    ```
+
+### Edit a Question
+
+Updates and returns an existing question.
+
+* Require Authentication: true
+* Require proper authorization: Question must belong to the current user
+* Request
+  * Method: PUT
+  * URL: /questions/:questionId
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "title": "Updated Title",
+      "body": "Updated Title"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Updated Title",
+      "body": "Updated Title"
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:40:36"
+    }
+    ```
+
+* Error response: Couldn't find a question with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "question couldn't be found",
+    }
+    ```
+
+### Delete a Question
+
+Deletes an existing question.
+
+* Require Authentication: true
+* Require proper authorization: Question must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /questions/:questionId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+    }
+    ```
+
+* Error response: Couldn't find a question with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Question couldn't be found",
+    }
+    ```
+
+## Answers
+
+### Get all Answers for a Question
+
+Returns all the answers for a question.
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /questions/:questionId/answers
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Answers": [
+        {
+          "id": 1,
+          "userId": 1,
+          "questionId": 1,
+          "answer": "It's simple! All you need to do is add the component.",
+          "createdAt": "Nov 22 2022 11:22",
+          "User": {
+             "id": 1,
+             "username": "demo-user",
+          }
+        }
+      ]
+    }
+    ```
+
+## Add Answer to Question
+
+Creates and returns a new answer to an associated question
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /questions/:questionId/answers
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "answer": "It's simple! All you need to do is add the component."
+    }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "userId": 1,
+      "questionId": 1,
+      "answer": "It's simple! All you need to do is add the component."
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:39:36"
+    }
+    ```
+
+* Error Response: Body validation error
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {
+              "answer": "This field is required",
+       } 
+    }
+    ```
+
+### Edit an Answer
+
+Updates and returns an existing question.
+
+* Require Authentication: true
+* Require proper authorization: Answer must belong to the current user
+* Request
+  * Method: PUT
+  * URL: /answers/:answerId
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "answer": "Updated Answer"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "userId": 1,
+      "questionId": 1,
+      "answer": "Updated Answer",
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:40:36"
+    }
+    ```
+
+* Error response: Couldn't find an answer with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "answer couldn't be found",
+    }
+    ```
+
+### Delete an Answer
+
+Deletes an existing question.
+
+* Require Authentication: true
+* Require proper authorization: Question must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /answers/:answerId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+    }
+    ```
+
+* Error response: Couldn't find an answer with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Answer couldn't be found",
+    }
+    ```
