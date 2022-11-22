@@ -1,1 +1,1 @@
-Welcome to the capstone-project wiki!
+Welcome to my capstone project wiki! I'd like to complete a clone of stack overflow, themed around coding, just like the original. Since the basic functionality is fairly simple, I'd like to complete as many bonus features as possible, including votes, tags, search, and complete user profiles.
