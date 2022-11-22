@@ -2,23 +2,32 @@
 
 ## Landing page
 
-<img width="1440" alt="Screen Shot 2022-11-21 at 4 32 16 PM" src="https://user-images.githubusercontent.com/108095119/203186366-09da4996-f69c-46fc-87d6-131a5a71470e.png">
+<img width="1440" alt="Screen Shot 2022-11-21 at 4 32 16 PM" src="https://user-images.githubusercontent.com/108095119/203224957-007f0625-a7b1-433e-9337-d92fb9a7defb.png">
+
+
 
 ## Authorization
-<img width="1440" alt="Screen Shot 2022-11-21 at 4 32 47 PM" src="https://user-images.githubusercontent.com/108095119/203186398-a10d3372-25f6-4cbc-abb1-ddedf7216b1b.png">
-<img width="1440" alt="Screen Shot 2022-11-21 at 4 33 08 PM" src="https://user-images.githubusercontent.com/108095119/203186420-05db4aa5-d47d-41df-a54e-73306e4f09b6.png">
+
+<img width="1440" alt="Screen Shot 2022-11-21 at 4 32 47 PM" src="https://user-images.githubusercontent.com/108095119/203225086-c9a3cfbf-1fbb-45d9-ae01-847e12cdf35c.png">
+
+<img width="1440" alt="Screen Shot 2022-11-21 at 4 33 08 PM" src="https://user-images.githubusercontent.com/108095119/203225326-65d09973-0d32-4657-a345-a757132c503c.png">
+
 
 ## All Questions
 
-<img width="1440" alt="Screen Shot 2022-11-21 at 4 33 49 PM" src="https://user-images.githubusercontent.com/108095119/203186472-088e0a7d-475c-485a-8058-fb41fa7e9510.png">
+<img width="1440" alt="Screen Shot 2022-11-21 at 4 33 49 PM" src="https://user-images.githubusercontent.com/108095119/203226281-99c602a8-1b34-4179-b3c6-78f9fe09dbab.png">
 
 ## Single Question
 
-<img width="1440" alt="Screen Shot 2022-11-21 at 4 34 08 PM" src="https://user-images.githubusercontent.com/108095119/203186500-fb35b9b8-d659-41ea-b263-fdbb244810dc.png">
+<img width="1440" alt="Screen Shot 2022-11-21 at 4 34 08 PM" src="https://user-images.githubusercontent.com/108095119/203226423-fff6b665-8571-4943-a104-98ef70d05d48.png">
 
 ## View Answers
 
-<img width="1440" alt="Screen Shot 2022-11-21 at 4 34 20 PM" src="https://user-images.githubusercontent.com/108095119/203186593-84c17fe3-b6aa-45ff-8dc2-8290e6622607.png">
+<img width="1440" alt="Screen Shot 2022-11-21 at 4 34 20 PM" src="https://user-images.githubusercontent.com/108095119/203226579-aafe82b5-d9f4-4884-8641-55773d
+
+<img width="761" alt="Screen Shot 2022-11-21 at 9 07 51 PM" src="https://user-images.githubusercontent.com/108095119/203226955-de63e3a7-7a24-4459-8d22-32c1a93440d9.png">
+1a2059.png">
+
 
 ## Ask Question
 
