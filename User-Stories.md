@@ -149,6 +149,7 @@
 * As a logged in user, I want to be able to add tags to my own questions
   * When creating or editing a question, I can search for available tags and add them to my questions
   * Each tag is clearly labelled, and includes information about what the tag covers
+  * If no prior tag has been created for this topic, a new tag is automatically made
     * So that users knowledgeable in a certain area can find my question and quickly answer it, or so that when the question is answered, other users can find answered questions in a certain subject
 
 ### Removing tags
