@@ -589,3 +589,49 @@ Deletes an existing question.
       "message": "Answer couldn't be found",
     }
     ```
+
+## TAGS - IN PROGRESS
+
+### Questions
+
+AllQuestions and SingleQuestion should include the key Tags:
+
+Question: {
+  ...questionData,
+  Tags: [ 
+    {
+    tagId,
+    tag,
+    description
+    }
+   ]
+  }
+
+GET /tags/:tagId/questions should post all the questions that include this tag
+
+ In the same format as AllQuestions and SingleQuestion
+ with errors for No Tag Found
+
+POST /questions/:questionId/tags
+
+  {
+   "tagId": 1
+  }
+
+ With errors for "tag not found"
+
+DELETE /questions/:questionId/tags/:tagId - to remove a tag from a question
+
+ With errors for "question not found" and "question does not have this tag"
+ {
+ "message": "Tag <tagId> successfully removed from question <questionId>"
+ }
+
+POST /tags - to add a tag
+
+  { 
+  "tag": "Python",
+  "description": "A cool declarative language named after the ever-famous Ball Python, not as is commonly believed, Monty Python"
+  }
+
+  With errors for "tag": "This field is required", "tag": "Length must be between 1 and 30 characters" and "description": "Length must be between 10 and 500 characters"
