@@ -82,7 +82,7 @@
 
 * As a logged in user, I want to be able to post new answers in response to other users' questions
   * When viewing any question, a "Your Answer" input form is automatically displayed beneath it, which supports rich text editing
-  * Clicking the "Post Your Answer" button brings me to a confirmation page with a list of tips and suggestions that I can use to improve my answer
+  * Clicking the "Post Your Answer" brings the me to the associated question, with my answer visible underneath it
       * So that I can help my peers find the solution to complex coding problems they are struggling with
 
 ### Viewing Answers
