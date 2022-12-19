@@ -660,3 +660,62 @@ should post all the questions that include this tag
   } 
 
   With errors for "tag": "This field is required", "tag": "Length must be between 1 and 30 characters" and "description": "Length must be between 10 and 500 characters"
+
+## VOTES
+
+### GET ALL QUESTIONS
+
+```
+[
+  {
+  ...questionData,
+  totalScore: 0
+  }
+]
+```
+
+### GET SINGLE QUESTION
+
+```
+{
+  ...questionData,
+  totalScore: 0
+}
+```
+
+### GET ALL ANSWERS
+
+```
+[
+  {
+    ...answerData,
+    totalScore: 0
+  }
+]
+```
+
+
+## GET ALL VOTES FOR A QUESTION AND ANSWER
+
+/api/questions/:questionId/votes
+/api/answers/:answerId/votes
+
+```
+[
+  {
+  id: 1,
+  userId: 1,
+  questionId: 1,
+  vote: 1
+  }
+]
+```
+
+## ADD VOTE TO QUESTION
+
+/api/questions/:questionId/votes
+
+## ADD VOTE TO ANSWER
+
+/api/questions/:questionId/votes
+
