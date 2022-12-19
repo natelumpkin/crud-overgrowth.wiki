@@ -695,7 +695,7 @@ should post all the questions that include this tag
 ```
 
 
-## GET ALL VOTES FOR A QUESTION AND ANSWER
+### GET ALL VOTES FOR A QUESTION AND ANSWER
 
 /api/questions/:questionId/votes
 /api/answers/:answerId/votes
@@ -711,11 +711,80 @@ should post all the questions that include this tag
 ]
 ```
 
-## ADD VOTE TO QUESTION
+### ADD VOTE TO QUESTION
 
-/api/questions/:questionId/votes
+POST /api/questions/:questionId/votes
 
-## ADD VOTE TO ANSWER
+Body: 
+```
+{
+  vote: 1
+}
+```
 
-/api/questions/:questionId/votes
+Response:
+201
+```
+{
+   id: 1,
+   questionId: 1,
+   vote: 1
+}
+```
+
+
+### ADD VOTE TO ANSWER
+
+POST/api/questions/:questionId/votes
+
+Body: 
+```
+{
+  vote: 1
+}
+```
+
+Response:
+201
+```
+{
+   id: 1,
+   answerId: 1,
+   vote: 1
+}
+```
+
+### UPDATE VOTE
+
+PUT /questionVotes/:voteId
+PUT /answerVotes/:voteId
+
+Body: 
+```
+{
+  vote: 0
+}
+```
+
+Response:
+```
+{
+   id: 1,
+   questionId: 1,
+   vote: 0
+}
+```
+
+### DELETE VOTE
+
+DELETE /questionVotes/:voteId
+DELETE /answerVotes/:voteId
+
+No Body
+
+Response
+200
+{
+"message": "successfully deleted"
+}
 
